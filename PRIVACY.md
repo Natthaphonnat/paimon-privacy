@@ -8,8 +8,7 @@ Last updated: 27 December 2026
 - **Member data:** when a member joins or changes their profile in a server, the bot checks their username, display name and nickname for private data and alerts server moderators. Names are not saved to our database.
 
 ## What we store outside Discord
-- Server settings: server, channel and message IDs, and which detection types admins turned off.
-- IDs of users who opted out.
+- Server settings: server, channel and message IDs.
 - Items users choose to save to their personal list, linked to their user ID.
 - Temporary session state used to resume the bot after a restart, which can include the requesting user's ID and name.
 - Operational console logs containing server names/IDs, usernames and command names.
@@ -17,6 +16,5 @@ Last updated: 27 December 2026
 We do not sell data or share it for advertising.
 
 ## Your choices
-- `/privacy optout` stops the bot from processing the content of your messages. `/privacy optin` turns it back on.
-- Server admins can change detection settings with `/secret`. These settings are deleted when the bot is removed from the server.
+- Server admins choose the alert channel with `/secret`. These settings are deleted when the bot is removed from the server.
 - To request access to or deletion of your data, contact us at https://discord.gg/uGk8QcZMRs
